@@ -2,8 +2,8 @@ body {
 	background-color:#B3CFE5;
 	text-align:center;
 }
-@media(max-width=100%){
-	body{
+@media(max-width:600px){
+	nav{
 		font-size:20px;
 		padding:5px 8px;
 	}
